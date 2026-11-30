@@ -5,7 +5,8 @@ this is an example github repo for ew200
 You maneuver your tank from left to right across the battlefield, shooting enemy tanks before they get past your defense. You start with 3 lives—every enemy tank that gets past your defenses costs a life, and losing all three lives ends the game.
 
 ### Gameplay Image:
-![screen shot of game](WarRaid.png)
+![screen shot of game](<img width="1811" height="974" alt="WarRaid" src="https://github.com/user-attachments/assets/53a3f5aa-6aee-4aca-aac3-a0819da059ed" />
+)
 
 ### How to Play:
 1. Clone this repository

@@ -18,15 +18,15 @@ You maneuver your tank from left to right across the battlefield, shooting enemy
 
 ---
 ## Tank game features
-1. Keyboard King: Incorporate key press events in the game play (2)
-2. Sound Blaster: Use sound effects based on game events (2)
-3. Level Up: Multiple game levels or increasing difficulty (4)
-4. Healthy Eater: Collectible powerups provide health or other advantages (4)
+1. Keyboard King: Incorporate key press events in the game play/spacebar shooting (2)
+2. Sound Blaster: Use sound effects based on game events/missile shooting and bomb effect (2)
+3. Level Up: Multiple game levels or increasing difficulty/wave comes bigger and faster (4)
+4. Healthy Eater: Collectible powerups provide health or other advantages/big bombs (4)
 5. Points-R-Us: Track player score (2)
 6. Over Achiever: Track high score between game plays (4)
-7. Shooter: Use projectiles in the game play (2)
-8. Textual: Use dynamically generated text (not a static graphic) (2)
+7. Shooter: Use projectiles in the game play/missiles (2)
+8. Textual: Use dynamically generated text (not a static graphic)/new bomb flashing text (2)
 9. Shifting Screens: Multiple screens (game play instructions, game over, etc) (2)
 10. The Walls Are Hard: Collisions constrain player movement (platforms, walls, etc) (4)
-11. Muzak: Play continuous background music during the game (2)
-12. Hardware Hacker: Use an external input device like a gamepad or joystick (3)
+11. Muzak: Play continuous background music during the game/Army song (2)
+12. Hardware Hacker: Use an external input device like a gamepad or joystick/PS5 Controller (3)
